@@ -12,7 +12,7 @@
 **Default Value**: `false`  
 **Usage**: Setting this variable will tell the script to place the downloaded shows where ever you specify.  
 **Example**: `"defaultOutputLocation": "/home/iepic/videos"`  
-This will place **ALL** downloaded videos into the directory `/home/iepic/videos` unless you are using `-o`
+This will place **ALL** downloaded videos into the directory `/home/iepic/videos` unless you are using `-o` or if you have `useKnownDownloadLocation` enabled and it has a directory for that show.
 
 ### episodePadding
 **Default Value**: `2`  
