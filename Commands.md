@@ -1,1 +1,1 @@
-Will be adding extenstive usage and examples of commands here. Much like how [Settings](Settings#Settings) is setup.
+Will be adding extensive usage and examples of commands here. Much like how [Settings](Settings#Settings) is setup.
