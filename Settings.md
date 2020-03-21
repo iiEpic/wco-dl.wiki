@@ -41,7 +41,7 @@ This variable is used in conjunction with `useKnownDownloadLocation`
 **Usage**: Setting this variable will tell the script how to save the file names.  
 **Example**: `"saveFormat": "{show}-Season{season}Episode{episode}-{desc}"`  
 **If** `includeShowDesc` **is set to true, this MUST contain** `{desc}` **in order to properly work.**  
-The example above would save my show as `Anime Name-Season01-Episode-01-Awesome Description`  
+The example above would save my show as `Anime Name-Season01Episode01-Awesome Description`  
 There is no set way to save a file, the only thing this variable needs is `{show} {season} {episode}`
 
 ### seasonPadding
