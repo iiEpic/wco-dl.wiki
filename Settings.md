@@ -54,4 +54,4 @@ This ensures there are **at least** two digits in the season number. So, season 
 **Default Value**: `true`  
 **Usage**: Setting this variable will tell the script to use the `savedLocations.json` file to properly place the files you are downloading in it's listed directory.  
 **Example**: `"useKnownDownloadLocation": true`  
-When set to true, the script will use the file `savedLocations.json` and grab the shows/animes folder location. If one does not exist, it will default to `"Output/Show_name"` where you ran the script.
+When set to true, the script will use the file `savedLocations.json` and grab the shows/animes folder location. If one does not exist, it will default to `"Output/Show_name"` where you ran the script or if `defaultOutputLocation` is not `false` it will place it in that directory
